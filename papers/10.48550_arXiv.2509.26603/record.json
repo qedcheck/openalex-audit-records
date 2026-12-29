@@ -1,0 +1,67 @@
+{
+  "schema": "qedcheck.openalex_audit_record.v1",
+  "audited_date_utc": "2026-12-30",
+  "folder": "10.48550_arXiv.2509.26603",
+  "target_doi": "10.48550/arXiv.2509.26603",
+  "target_doi_url": "https://doi.org/10.48550/arXiv.2509.26603",
+  "openalex_work_id": "https://openalex.org/W7084099156",
+  "paper_title": "DeepScientist: Advancing Frontier-Pushing Scientific Findings Progressively",
+  "authors": "Yixuan Weng, Minjun Zhu, Qiujie Xie, et al. (WestlakeNLP / ResearAI, ICLR 2026)",
+  "venue": "ICLR 2026 (arXiv:2509.26603v1)",
+  "arxiv_id": "2509.26603",
+  "pdf_version_checked": "v1",
+  "pdf_version_stamp": "arXiv:2509.26603v1  [cs.CL]  30 Sep 2025",
+  "pdf_pages": 19,
+  "pdf_sha256": "76c3805b2344c32f3245f0500bcfd8ae129cd221f821da509817121c1485cae8",
+  "upstream_code_url": "https://github.com/ResearAI/DeepScientist",
+  "upstream_code_pushed_at": "2026-06-28T16:39:26Z",
+  "verdict": "ARTIFACT_DISCREPANCY_AUTHOR_CONFIRMED",
+  "verdict_label": "Artifact Discrepancy: Lean 4 & Z3 Proved (Confirmed by Authors 2026-12-23)",
+  "summary": "Machine-checked cross-artifact audit of two headline system-generated findings highlighted on pages 1 and 4 of DeepScientist (10.48550/arXiv.2509.26603v1, ICLR 2026) and released at ResearAI/T-Detect (pushed 2025-12-01) and ResearAI/TDT-Text-Detect (pushed 2025-10-14). (1) In T-Detect (scripts/detectors/t_detect.py#L63-64), multiplying every document score by the uniform positive constant sqrt(nu/(nu-2)) strictly preserves pairwise rankings and AUROC for all nu > 2 (proved in Lean 4.37.1 theorem positive_scale_preserves_order and Two-Phase Z3 SMT2), contradicting Table 6 nu-ablation attribution (actual code delta vs. Fast-DetectGPT is an unmentioned L1 vs. L2 norm length scaling). (2) In TDT (scripts/detectors/tdt.py#L35-39), applying 1D scipy.stats.gaussian_kde prior to pywt.cwt is strictly permutation-invariant (proved in Lean 4.37.1 theorem kde_swap_invariant), erasing positional token order before wavelet analysis. Responsible disclosure was sent on 2026-12-22; co-author Yixuan Weng (WestlakeNLP) replied on 2026-12-23 confirming the observations and providing helpful context that DeepScientist intentionally ran May 2025 models optimizing strictly for performance with minimal human intervention.",
+  "disclosure_note": "Privately disclosed 2026-12-22; confirmed by co-author Yixuan Weng (WestlakeNLP) on 2026-12-23.",
+  "formal_proofs": [
+    {
+      "path": "proofs/t_detect_proof.lean",
+      "sha256": "d5f57bb05ec3e069fe6bdbcc5422a343e846350e6cabf9fe640cfc1711f57dd3"
+    },
+    {
+      "path": "proofs/t_detect_phase1_premises.smt2",
+      "sha256": "4c79d9aeb7505b178b2b0fe0eba51b9df0ce934068fb72795707097acc6e7301"
+    },
+    {
+      "path": "proofs/t_detect_phase2_refutation.smt2",
+      "sha256": "ad54a6f8346348fc8aef5126c6925f72284909b6f01096167617b97e4b234470"
+    },
+    {
+      "path": "proofs/tdt_proof.lean",
+      "sha256": "1e5dc1704c346f6ec1e823e302c26a9ba69c0c99d4c21fb6eff2c34c2aa8f55a"
+    },
+    {
+      "path": "proofs/tdt_phase1_premises.smt2",
+      "sha256": "e008ac3527ca334b447edd730087e226a37a5e6bbc5cdc5a868906d10a9d0407"
+    },
+    {
+      "path": "proofs/tdt_phase2_refutation.smt2",
+      "sha256": "a128dbb0c3f2feccbe0967bf60893e7e84dd62e5f67029262f30f8578255bdfb"
+    }
+  ],
+  "z3_proof_pairs": [
+    {
+      "phase1_smt2": "proofs/t_detect_phase1_premises.smt2",
+      "phase2_smt2": "proofs/t_detect_phase2_refutation.smt2"
+    },
+    {
+      "phase1_smt2": "proofs/tdt_phase1_premises.smt2",
+      "phase2_smt2": "proofs/tdt_phase2_refutation.smt2"
+    }
+  ],
+  "public_folder_url": "https://github.com/qedcheck/openalex-audit-records/tree/main/papers/10.48550_arXiv.2509.26603",
+  "qedfolio_url": "https://qed.signalpassai.com/?ref=openalex_w1_deepscientist",
+  "methodology_preprint_doi": "10.48550/arXiv.2612.38572",
+  "reviewer": {
+    "name": "Yifeng Qin",
+    "email": "signalpass.ai@gmail.com",
+    "organization": "SignalPass QEDCheck"
+  },
+  "scope_note": "Deterministic artifact-level check against the exact PDF version stamp and public artifacts listed above. Findings require human review and do not assert author intent."
+}

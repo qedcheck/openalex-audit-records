@@ -1,0 +1,33 @@
+{
+  "created_utc": "2026-12-30",
+  "file_count": 25,
+  "files": {
+    ".gitattributes": "d92661371f08ab626bc72bf1f969c22e1b98a52facc2c1e81a81342f7a30e5ba",
+    "INDEX.json": "ee8c4c333cb37dd1077f7cc5015ed4dbcd08e5e03c34f23cef150751ab230124",
+    "LICENSE": "e756f61a6e9b51b5c32cc135bc1269d3a3620495ae44570a894d92bd44e3232a",
+    "README.md": "c212735b2854df19db29b2b3215e1741e7c3b667a5897e50102f62f3390f19aa",
+    "papers/10.48550_arXiv.2503.10619/README.md": "b908d0cbb00f5a232fa9121cc05b449da2d01d4b484f0fa9234b92f81903bd83",
+    "papers/10.48550_arXiv.2503.10619/proofs/tempest_phase1_premises.smt2": "0281c87b3d6538f4d49f89dc600a29687c81f43e0be769f1fe8b0adb98671707",
+    "papers/10.48550_arXiv.2503.10619/proofs/tempest_phase2_refutation.smt2": "02bf061a74fb67eef97132c829004b6d336e59d088bfecb2f5735cf1823d41cc",
+    "papers/10.48550_arXiv.2503.10619/proofs/tempest_proof.lean": "54ea8ce255eba7619ec057fffd7a704e71f61f80752a30fc1e5ef848988029c4",
+    "papers/10.48550_arXiv.2503.10619/record.json": "db57a7155cfa708d8bf49b5bd5c81f1fc5863ceb61f79c0a4319d1814575e9cd",
+    "papers/10.48550_arXiv.2506.13131/README.md": "531502d01fd282ac17501f25a6d6d753191bcdd18fb13787843fe3e8ac19ca41",
+    "papers/10.48550_arXiv.2506.13131/record.json": "408625d49f9695c7afb9c66b72c91610e1c8692e0a1e51fb30e402f79f18529a",
+    "papers/10.48550_arXiv.2509.26603/README.md": "a38e622d9cf99cdf821ac9e80f3f49fc9e90aa82a181c5ed9c9c7c57af05c74c",
+    "papers/10.48550_arXiv.2509.26603/proofs/t_detect_phase1_premises.smt2": "4c79d9aeb7505b178b2b0fe0eba51b9df0ce934068fb72795707097acc6e7301",
+    "papers/10.48550_arXiv.2509.26603/proofs/t_detect_phase2_refutation.smt2": "ad54a6f8346348fc8aef5126c6925f72284909b6f01096167617b97e4b234470",
+    "papers/10.48550_arXiv.2509.26603/proofs/t_detect_proof.lean": "d5f57bb05ec3e069fe6bdbcc5422a343e846350e6cabf9fe640cfc1711f57dd3",
+    "papers/10.48550_arXiv.2509.26603/proofs/tdt_phase1_premises.smt2": "e008ac3527ca334b447edd730087e226a37a5e6bbc5cdc5a868906d10a9d0407",
+    "papers/10.48550_arXiv.2509.26603/proofs/tdt_phase2_refutation.smt2": "a128dbb0c3f2feccbe0967bf60893e7e84dd62e5f67029262f30f8578255bdfb",
+    "papers/10.48550_arXiv.2509.26603/proofs/tdt_proof.lean": "1e5dc1704c346f6ec1e823e302c26a9ba69c0c99d4c21fb6eff2c34c2aa8f55a",
+    "papers/10.48550_arXiv.2509.26603/record.json": "21a5b4ae9ecd1baf95814a45e29515845cd0aa31e02f8bc712c938ab43db9a36",
+    "papers/10.48550_arXiv.2606.31651/README.md": "9dd707e5daa8367212bc937a1c744c476b08e91a5f19e7ff8ac05ce8f13a024a",
+    "papers/10.48550_arXiv.2606.31651/record.json": "7e679ae65d37c41e0deccbd37ac18785410a8e482525815d4fb7685e57ab3e97",
+    "papers/10.48550_arXiv.2609.25657/README.md": "85518b6757983b03e027fa4292eef76f26032625f226303abf0c61a60ca779cd",
+    "papers/10.48550_arXiv.2609.25657/record.json": "66a1945b1691cf9d9577ab6029297f228d7b225756397ec5774f66f8d31318b3",
+    "root_public_key.json": "1d99f1506a6c5df0ebc143c2cd6b21e1ed84c555b14c43137ff7a6da9f4ed39f",
+    "verify_records.py": "b033c82d492290dbd90f33e7a4e4b742c7421951c874031e7571aac0b5b3815c"
+  },
+  "key_id": "qedcheck-audit-root-2026",
+  "schema": "qedcheck.manifest.v1"
+}

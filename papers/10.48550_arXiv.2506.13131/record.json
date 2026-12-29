@@ -1,0 +1,33 @@
+{
+  "schema": "qedcheck.openalex_audit_record.v1",
+  "audited_date_utc": "2026-12-30",
+  "folder": "10.48550_arXiv.2506.13131",
+  "target_doi": "10.48550/arXiv.2506.13131",
+  "target_doi_url": "https://doi.org/10.48550/arXiv.2506.13131",
+  "openalex_work_id": "https://openalex.org/W4415108068",
+  "paper_title": "AlphaEvolve: A coding agent for scientific and algorithmic discovery",
+  "authors": "Alexander Novikov, Ngân Vũ, Marvin Eisenberger, et al. (Google DeepMind)",
+  "venue": "arXiv Preprint (Google DeepMind)",
+  "arxiv_id": "2506.13131",
+  "pdf_version_checked": "v1",
+  "pdf_version_stamp": "arXiv:2506.13131v1  [cs.AI]  16 Jun 2025",
+  "pdf_pages": 44,
+  "pdf_sha256": "eae1f3c56d13ebc4966e4efc57d40ee27cbb4af55329770c113dedf14460970b",
+  "upstream_code_url": "https://github.com/google-deepmind/alphaevolve_results",
+  "upstream_code_pushed_at": "2026-01-05T22:20:00Z",
+  "verdict": "CORROBORATED",
+  "verdict_label": "Positive Control: Corroborated (8/8 Notebooks Passed)",
+  "summary": "Independent offline deterministic replay of the public Google DeepMind AlphaEvolve mathematical results repository (google-deepmind/alphaevolve_results). All 8/8 published verification notebooks passed end-to-end offline execution, including exact algebraic verification of the rank-23 <3,3,3> matrix multiplication tensor decomposition over {-1, 0, 1} and the 11-dimensional 593-sphere kissing number construction. Zero cross-artifact discrepancies were found between manuscript claims and released computational artifacts.",
+  "disclosure_note": "Positive corroboration record; no defects to disclose.",
+  "formal_proofs": [],
+  "z3_proof_pairs": [],
+  "public_folder_url": "https://github.com/qedcheck/openalex-audit-records/tree/main/papers/10.48550_arXiv.2506.13131",
+  "qedfolio_url": "https://qed.signalpassai.com/?ref=openalex_w1_alphaevolve",
+  "methodology_preprint_doi": "10.48550/arXiv.2612.38572",
+  "reviewer": {
+    "name": "Yifeng Qin",
+    "email": "signalpass.ai@gmail.com",
+    "organization": "SignalPass QEDCheck"
+  },
+  "scope_note": "Deterministic artifact-level check against the exact PDF version stamp and public artifacts listed above. Findings require human review and do not assert author intent."
+}

@@ -1,0 +1,68 @@
+{
+  "schema": "qedcheck.openalex_audit_index.v1",
+  "updated_utc": "2026-12-30",
+  "maintainer": {
+    "name": "Yifeng Qin",
+    "email": "signalpass.ai@gmail.com"
+  },
+  "repository": "https://github.com/qedcheck/openalex-audit-records",
+  "methodology_preprint_doi": "10.48550/arXiv.2612.38572",
+  "record_count": 5,
+  "records": [
+    {
+      "folder": "10.48550_arXiv.2506.13131",
+      "target_doi": "10.48550/arXiv.2506.13131",
+      "openalex_work_id": "https://openalex.org/W4415108068",
+      "title": "AlphaEvolve: A coding agent for scientific and algorithmic discovery",
+      "pdf_version_checked": "v1",
+      "pdf_version_stamp": "arXiv:2506.13131v1  [cs.AI]  16 Jun 2025",
+      "verdict": "CORROBORATED",
+      "record_path": "papers/10.48550_arXiv.2506.13131/record.json",
+      "readme_path": "papers/10.48550_arXiv.2506.13131/README.md"
+    },
+    {
+      "folder": "10.48550_arXiv.2609.25657",
+      "target_doi": "10.48550/arXiv.2609.25657",
+      "openalex_work_id": "https://openalex.org/W7214245995",
+      "title": "Targeted Review for AI-Assisted Biodiversity Surveys: Active Continuous-Score Occupancy Modeling",
+      "pdf_version_checked": "v2",
+      "pdf_version_stamp": "arXiv:2609.25657v2  [cs.LG]  1 Dec 2026",
+      "verdict": "CORROBORATED",
+      "record_path": "papers/10.48550_arXiv.2609.25657/record.json",
+      "readme_path": "papers/10.48550_arXiv.2609.25657/README.md"
+    },
+    {
+      "folder": "10.48550_arXiv.2606.31651",
+      "target_doi": "10.48550/arXiv.2606.31651",
+      "openalex_work_id": "https://openalex.org/W7166889523",
+      "title": "FARS: A Fully Automated Research System Deployed at Scale",
+      "pdf_version_checked": "v2",
+      "pdf_version_stamp": "arXiv:2606.31651v2  [cs.AI]  13 Jul 2026",
+      "verdict": "CORROBORATED_TRANSCRIPTION",
+      "record_path": "papers/10.48550_arXiv.2606.31651/record.json",
+      "readme_path": "papers/10.48550_arXiv.2606.31651/README.md"
+    },
+    {
+      "folder": "10.48550_arXiv.2509.26603",
+      "target_doi": "10.48550/arXiv.2509.26603",
+      "openalex_work_id": "https://openalex.org/W7084099156",
+      "title": "DeepScientist: Advancing Frontier-Pushing Scientific Findings Progressively",
+      "pdf_version_checked": "v1",
+      "pdf_version_stamp": "arXiv:2509.26603v1  [cs.CL]  30 Sep 2025",
+      "verdict": "ARTIFACT_DISCREPANCY_AUTHOR_CONFIRMED",
+      "record_path": "papers/10.48550_arXiv.2509.26603/record.json",
+      "readme_path": "papers/10.48550_arXiv.2509.26603/README.md"
+    },
+    {
+      "folder": "10.48550_arXiv.2503.10619",
+      "target_doi": "10.48550/arXiv.2503.10619",
+      "openalex_work_id": "https://openalex.org/W4416045849",
+      "title": "Tempest: Autonomous Multi-Turn Jailbreaking of Large Language Models with Tree Search",
+      "pdf_version_checked": "v5",
+      "pdf_version_stamp": "arXiv:2503.10619v5  [cs.AI]  28 May 2025",
+      "verdict": "ARTIFACT_DISCREPANCY",
+      "record_path": "papers/10.48550_arXiv.2503.10619/record.json",
+      "readme_path": "papers/10.48550_arXiv.2503.10619/README.md"
+    }
+  ]
+}

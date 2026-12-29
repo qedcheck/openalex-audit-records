@@ -1,0 +1,8 @@
+{
+  "algorithm": "Ed25519",
+  "created_utc": "2026-12-22T00:00:00Z",
+  "key_id": "qedcheck-audit-root-2026",
+  "note": "Unified root signing key (qedcheck-audit-root-2026) shared across qedcheck/ai-scientist-audit-2026 and qedcheck/openalex-audit-records manifests.",
+  "public_key_hex": "203e2b14d553386d8ff2df03da4663d2e5f59a2a1f2fe5ecb42d7d03e90a76a2",
+  "public_key_sha256": "0950b706e99cb4a69314120acb9c8eaa8ea4814e790ac7d82d3953ec4316112e"
+}

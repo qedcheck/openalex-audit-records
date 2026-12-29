@@ -1,0 +1,33 @@
+{
+  "schema": "qedcheck.openalex_audit_record.v1",
+  "audited_date_utc": "2026-12-30",
+  "folder": "10.48550_arXiv.2606.31651",
+  "target_doi": "10.48550/arXiv.2606.31651",
+  "target_doi_url": "https://doi.org/10.48550/arXiv.2606.31651",
+  "openalex_work_id": "https://openalex.org/W7166889523",
+  "paper_title": "FARS: A Fully Automated Research System Deployed at Scale",
+  "authors": "Qiong Tang, Tianxiang Sun, Xiangkun Hu, et al. (Analemma)",
+  "venue": "arXiv Preprint (Analemma)",
+  "arxiv_id": "2606.31651",
+  "pdf_version_checked": "v2",
+  "pdf_version_stamp": "arXiv:2606.31651v2  [cs.AI]  13 Jul 2026",
+  "pdf_pages": 20,
+  "pdf_sha256": "a05a021aada5ade821a96cd6d3fed3638651b9c035fd6d9a8ab7c3bcf51a8925",
+  "upstream_code_url": "https://github.com/qedcheck/ai-scientist-audit-2026",
+  "upstream_code_pushed_at": "2026-12-28T02:43:37Z",
+  "verdict": "CORROBORATED_TRANSCRIPTION",
+  "verdict_label": "Specificity Contrast: Zero Sealed Numeric/Manifest Fabrications (185 Repos)",
+  "summary": "Cross-artifact audit of the 185 publicly released repositories associated with FARS (10.48550/arXiv.2606.31651v2). Across Stage-1 and Stage-2 checks (33 deep-reviewed repos: 3 high-signal + 30 stratified), QEDCheck found 0 manifest SHA-256 mismatches and 0 sealed table-vs.-log numeric fabrications, corroborating 18 numerically paired studies (with 3 minor metadata notes including analemma.bib:L66). For honest scientific context, the study's own 276 human expert blind reviews average 3.20/6 (21.7% human integrity flags) and offline standalone sandbox execution succeeds on 3/75 eligible bundles (4.00%; 110/185 lack standalone entrypoints). This record demonstrates that deterministic verification separates faithful data transcription from broader scientific merit.",
+  "disclosure_note": "Courtesy notice sent 2026-12-22; zero sealed numeric fabrications reported.",
+  "formal_proofs": [],
+  "z3_proof_pairs": [],
+  "public_folder_url": "https://github.com/qedcheck/openalex-audit-records/tree/main/papers/10.48550_arXiv.2606.31651",
+  "qedfolio_url": "https://qed.signalpassai.com/?ref=openalex_w1_fars",
+  "methodology_preprint_doi": "10.48550/arXiv.2612.38572",
+  "reviewer": {
+    "name": "Yifeng Qin",
+    "email": "signalpass.ai@gmail.com",
+    "organization": "SignalPass QEDCheck"
+  },
+  "scope_note": "Deterministic artifact-level check against the exact PDF version stamp and public artifacts listed above. Findings require human review and do not assert author intent."
+}

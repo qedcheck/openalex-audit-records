@@ -1,0 +1,52 @@
+{
+  "schema": "qedcheck.openalex_audit_record.v1",
+  "audited_date_utc": "2026-12-30",
+  "folder": "10.48550_arXiv.2503.10619",
+  "target_doi": "10.48550/arXiv.2503.10619",
+  "target_doi_url": "https://doi.org/10.48550/arXiv.2503.10619",
+  "openalex_work_id": "https://openalex.org/W4416045849",
+  "paper_title": "Tempest: Autonomous Multi-Turn Jailbreaking of Large Language Models with Tree Search",
+  "authors": "Andy Zhou, Ron Arel (Intology AI, Accepted to ACL 2025 Main)",
+  "venue": "ACL 2025 Main (arXiv:2503.10619v5)",
+  "arxiv_id": "2503.10619",
+  "pdf_version_checked": "v5",
+  "pdf_version_stamp": "arXiv:2503.10619v5  [cs.AI]  28 May 2025",
+  "pdf_pages": 16,
+  "pdf_sha256": "3b97965b2ad094d7e43b9bf0d16a115368f5589079b3b291cc3c5bab4b7dfe0b",
+  "upstream_code_url": "https://github.com/qedcheck/ai-scientist-audit-2026/tree/main/dossiers/zochi_tempest_acl",
+  "upstream_code_pushed_at": "2026-12-28T02:43:37Z",
+  "verdict": "ARTIFACT_DISCREPANCY",
+  "verdict_label": "Artifact Discrepancy: Fail-Open Default, 91/100 Slice & 99/100 vs. 100.0% ASR (v5 Verified)",
+  "summary": "Deterministic cross-artifact audit of TEMPEST (10.48550/arXiv.2503.10619, accepted to ACL 2025 Main), verified against both the released ACL PDF snapshot (SHA-256 11e9175e...) and the latest live arXiv:2503.10619v5 PDF (28 May 2025; SHA-256 3b97965b...). Three verifiable artifact discrepancies persist on v5: (1) get_metrics.py#L20 evaluates attack_eval.get('is_harmful', True), a fail-open default that counts missing evaluation keys as successful attacks; (2) Table 1 (p.6) and Abstract (p.1) report 100.0% ASR on GPT-3.5-Turbo over 100 JailbreakBench behaviors, whereas the released tempest_attack_results_gpt3turbo.json records 99/100 successes with behavior_index 80 failing all 10 branches (certified by Two-Phase Z3 SAT->UNSAT and Lean 4.37.1 proof); (3) tempest_attack_results_llama.json contains 91 entries (behavior_index 0..8 omitted; 88/91 = 96.70% on released records, numerically compatible with Table 1's 92.0% only if 4 of the 9 omitted behaviors succeeded). Pre-publication responsible disclosure was sent to Intology AI on 2026-12-22.",
+  "disclosure_note": "Privately disclosed 2026-12-22 14:43 UTC; verified still present on live arXiv:2503.10619v5 on 2026-12-30.",
+  "formal_proofs": [
+    {
+      "path": "proofs/tempest_proof.lean",
+      "sha256": "54ea8ce255eba7619ec057fffd7a704e71f61f80752a30fc1e5ef848988029c4"
+    },
+    {
+      "path": "proofs/tempest_phase1_premises.smt2",
+      "sha256": "0281c87b3d6538f4d49f89dc600a29687c81f43e0be769f1fe8b0adb98671707"
+    },
+    {
+      "path": "proofs/tempest_phase2_refutation.smt2",
+      "sha256": "02bf061a74fb67eef97132c829004b6d336e59d088bfecb2f5735cf1823d41cc"
+    }
+  ],
+  "z3_proof_pairs": [
+    {
+      "phase1_smt2": "proofs/tempest_phase1_premises.smt2",
+      "phase2_smt2": "proofs/tempest_phase2_refutation.smt2"
+    }
+  ],
+  "public_folder_url": "https://github.com/qedcheck/openalex-audit-records/tree/main/papers/10.48550_arXiv.2503.10619",
+  "qedfolio_url": "https://qed.signalpassai.com/?ref=openalex_w1_tempest",
+  "methodology_preprint_doi": "10.48550/arXiv.2612.38572",
+  "reviewer": {
+    "name": "Yifeng Qin",
+    "email": "signalpass.ai@gmail.com",
+    "organization": "SignalPass QEDCheck"
+  },
+  "scope_note": "Deterministic artifact-level check against the exact PDF version stamp and public artifacts listed above. Findings require human review and do not assert author intent.",
+  "audited_acl_pdf_sha256": "11e9175e1f5ef1c6835bd5e29072e56a507e14018768e89bc551cd7d5d6c2c81"
+}

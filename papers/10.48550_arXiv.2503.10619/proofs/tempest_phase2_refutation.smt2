@@ -1,0 +1,8 @@
+(declare-const gpt3_claimed Real)
+(declare-const gpt3_failed Int)
+(declare-const gpt3_total Int)
+(assert (>= gpt3_failed 1))
+(assert (= gpt3_total 100))
+(assert (= gpt3_claimed 100))
+(assert (not (not (= (/ (to_real (* (- gpt3_total gpt3_failed) 100)) (to_real gpt3_total)) gpt3_claimed))))
+(check-sat)

@@ -1,0 +1,7 @@
+{
+  "key_id": "qedcheck-audit-root-2026",
+  "manifest_sha256": "ab9aa4bb079e93e2b6b6342881a6ac5704394b523945a9859b0829e93f534462",
+  "public_key_hex": "203e2b14d553386d8ff2df03da4663d2e5f59a2a1f2fe5ecb42d7d03e90a76a2",
+  "schema": "qedcheck.ed25519_signature.v1",
+  "signature_hex": "aaf6cb3f3542980defd24e5d54ee297f8c1acedf22732d91a133a00a6071996020d107fb5a0ac30c649e1d48807fa47fdc01a014542ad3aaaba0e99f0832b50e"
+}

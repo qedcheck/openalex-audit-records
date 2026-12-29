@@ -1,0 +1,33 @@
+{
+  "schema": "qedcheck.openalex_audit_record.v1",
+  "audited_date_utc": "2026-12-30",
+  "folder": "10.48550_arXiv.2609.25657",
+  "target_doi": "10.48550/arXiv.2609.25657",
+  "target_doi_url": "https://doi.org/10.48550/arXiv.2609.25657",
+  "openalex_work_id": "https://openalex.org/W7214245995",
+  "paper_title": "Targeted Review for AI-Assisted Biodiversity Surveys: Active Continuous-Score Occupancy Modeling",
+  "authors": "Timm Haucke, Lauren Harrell, Justin Kay, et al. (NeurIPS 2026 Main Best Paper)",
+  "venue": "NeurIPS 2026 Main Best Paper",
+  "arxiv_id": "2609.25657",
+  "pdf_version_checked": "v2",
+  "pdf_version_stamp": "arXiv:2609.25657v2  [cs.LG]  1 Dec 2026",
+  "pdf_pages": 28,
+  "pdf_sha256": "45b66b42f90866a49ac7596c728a847a4093e0e0fe6b33cd571b4741858d9ca3",
+  "upstream_code_url": "https://github.com/timmh/acorn",
+  "upstream_code_pushed_at": "2026-12-05T07:06:28Z",
+  "verdict": "CORROBORATED",
+  "verdict_label": "Positive Control: Corroborated (Clean AST & Table Parity)",
+  "summary": "Deterministic cross-artifact audit of the NeurIPS 2026 Main Best Paper ACORN (10.48550/arXiv.2609.25657v2) and its official codebase (timmh/acorn, last pushed 2026-12-05). Zero evaluation-logic contradictions, zero fail-open metric defaults, and zero table-parity discrepancies were found. One initial Stage-1 static AST alert at analyze_results.py:2386 was deterministically and manually adjudicated as a benign plotting helper, confirming zero true defects.",
+  "disclosure_note": "Positive corroboration record; zero true discrepancies found.",
+  "formal_proofs": [],
+  "z3_proof_pairs": [],
+  "public_folder_url": "https://github.com/qedcheck/openalex-audit-records/tree/main/papers/10.48550_arXiv.2609.25657",
+  "qedfolio_url": "https://qed.signalpassai.com/?scan=timmh/acorn&ref=openalex_w1_acorn",
+  "methodology_preprint_doi": "10.48550/arXiv.2612.38572",
+  "reviewer": {
+    "name": "Yifeng Qin",
+    "email": "signalpass.ai@gmail.com",
+    "organization": "SignalPass QEDCheck"
+  },
+  "scope_note": "Deterministic artifact-level check against the exact PDF version stamp and public artifacts listed above. Findings require human review and do not assert author intent."
+}
