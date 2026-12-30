@@ -47,8 +47,8 @@
       "target_doi": "10.48550/arXiv.2509.26603",
       "openalex_work_id": "https://openalex.org/W7084099156",
       "title": "DeepScientist: Advancing Frontier-Pushing Scientific Findings Progressively",
-      "pdf_version_checked": "v1",
-      "pdf_version_stamp": "arXiv:2509.26603v1  [cs.CL]  30 Sep 2025",
+      "pdf_version_checked": "ICLR 2026 publishedVersion (57pp) + arXiv v1 (19pp)",
+      "pdf_version_stamp": "ICLR 2026 publishedVersion (57pp) & arXiv:2509.26603v1 [cs.CL] 30 Sep 2025 (19pp)",
       "verdict": "ARTIFACT_DISCREPANCY_AUTHOR_CONFIRMED",
       "record_path": "papers/10.48550_arXiv.2509.26603/record.json",
       "readme_path": "papers/10.48550_arXiv.2509.26603/README.md"

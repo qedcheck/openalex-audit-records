@@ -48,5 +48,7 @@
     "organization": "SignalPass QEDCheck"
   },
   "scope_note": "Deterministic artifact-level check against the exact PDF version stamp and public artifacts listed above. Findings require human review and do not assert author intent.",
-  "audited_acl_pdf_sha256": "11e9175e1f5ef1c6835bd5e29072e56a507e14018768e89bc551cd7d5d6c2c81"
+  "audited_acl_pdf_sha256": "11e9175e1f5ef1c6835bd5e29072e56a507e14018768e89bc551cd7d5d6c2c81",
+  "audited_timestamp_utc": "2026-12-30T03:49:00Z",
+  "openalex_locations_checked_utc": "2026-12-30"
 }
