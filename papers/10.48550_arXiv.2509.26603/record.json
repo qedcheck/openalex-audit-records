@@ -70,6 +70,8 @@
   "arxiv_pdf_version_stamp": "arXiv:2509.26603v1  [cs.CL]  30 Sep 2025",
   "arxiv_pdf_pages": 19,
   "arxiv_pdf_sha256": "76c3805b2344c32f3245f0500bcfd8ae129cd221f821da509817121c1485cae8",
-  "audited_timestamp_utc": "2026-12-30T03:49:00Z",
-  "openalex_locations_checked_utc": "2026-12-30"
+  "audited_timestamp_utc": "2026-12-30T04:07:15Z",
+  "openalex_locations_checked_utc": "2026-12-30",
+  "zenodo_peer_review_doi": "10.5281/zenodo.25777692",
+  "zenodo_peer_review_url": "https://zenodo.org/record/25777692"
 }

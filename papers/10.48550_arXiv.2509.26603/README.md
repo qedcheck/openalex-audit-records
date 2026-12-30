@@ -2,6 +2,7 @@
 
 - **Target DOI**: `https://doi.org/10.48550/arXiv.2509.26603`
 - **OpenAlex Work**: https://openalex.org/W7084099156
+- **Zenodo Peer Review DOI**: [`10.5281/zenodo.25777692`](https://doi.org/10.5281/zenodo.25777692)
 - **Inspected Latest PDF Stamp**: `ICLR 2026 publishedVersion (57pp) & arXiv:2509.26603v1 [cs.CL] 30 Sep 2025 (19pp)`
 - **Verdict**: `ARTIFACT_DISCREPANCY_AUTHOR_CONFIRMED` (Artifact Discrepancy: Lean 4 & Z3 Proved (Confirmed by Authors 2026-12-23))
 - **Audit Date**: `2026-12-30` · **Reviewer**: Yifeng Qin (`signalpass.ai@gmail.com`)

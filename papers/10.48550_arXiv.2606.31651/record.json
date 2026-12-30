@@ -30,6 +30,8 @@
     "organization": "SignalPass QEDCheck"
   },
   "scope_note": "Deterministic artifact-level check against the exact PDF version stamp and public artifacts listed above. Findings require human review and do not assert author intent.",
-  "audited_timestamp_utc": "2026-12-30T03:49:00Z",
-  "openalex_locations_checked_utc": "2026-12-30"
+  "audited_timestamp_utc": "2026-12-30T04:07:15Z",
+  "openalex_locations_checked_utc": "2026-12-30",
+  "zenodo_peer_review_doi": "10.5281/zenodo.25777683",
+  "zenodo_peer_review_url": "https://zenodo.org/record/25777683"
 }

@@ -1,7 +1,7 @@
 {
   "key_id": "qedcheck-audit-root-2026",
-  "manifest_sha256": "9c5ca3998fd84343948d043d4a8c6f82c3baca3dbfc87cfe3b5c0dc74262123a",
+  "manifest_sha256": "83a7268b55b61f63facf21ba109360a187846e8837f3cbc5344bbb8d225608c2",
   "public_key_hex": "203e2b14d553386d8ff2df03da4663d2e5f59a2a1f2fe5ecb42d7d03e90a76a2",
   "schema": "qedcheck.ed25519_signature.v1",
-  "signature_hex": "87ff0b49581fa7d359e772da933f64822f125e3fdf1c50a6408a960df3f3efa870ee8426370cbde89a85bb98bfceda498eb223115c14094042e35f6f7c37cf01"
+  "signature_hex": "bbf366d594c26e1aa1f73da601f062e27c14bfd014ed9ec9a766f0f9a2b9aef2b40069360c8bbaf98ab740814242ae31106133cd8be474a6187b1e9f4565220e"
 }

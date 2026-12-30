@@ -2,6 +2,7 @@
 
 - **Target DOI**: `https://doi.org/10.48550/arXiv.2606.31651`
 - **OpenAlex Work**: https://openalex.org/W7166889523
+- **Zenodo Peer Review DOI**: [`10.5281/zenodo.25777683`](https://doi.org/10.5281/zenodo.25777683)
 - **Inspected Latest PDF Stamp**: `arXiv:2606.31651v2  [cs.AI]  13 Jul 2026`
 - **Verdict**: `CORROBORATED_TRANSCRIPTION` (Specificity Contrast: Zero Sealed Numeric/Manifest Fabrications (185 Repos))
 - **Audit Date**: `2026-12-30` · **Reviewer**: Yifeng Qin (`signalpass.ai@gmail.com`)

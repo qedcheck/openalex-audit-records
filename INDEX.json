@@ -18,7 +18,9 @@
       "pdf_version_stamp": "arXiv:2506.13131v1  [cs.AI]  16 Jun 2025",
       "verdict": "CORROBORATED",
       "record_path": "papers/10.48550_arXiv.2506.13131/record.json",
-      "readme_path": "papers/10.48550_arXiv.2506.13131/README.md"
+      "readme_path": "papers/10.48550_arXiv.2506.13131/README.md",
+      "zenodo_peer_review_doi": "10.5281/zenodo.25777666",
+      "zenodo_peer_review_url": "https://zenodo.org/record/25777666"
     },
     {
       "folder": "10.48550_arXiv.2609.25657",
@@ -29,7 +31,9 @@
       "pdf_version_stamp": "arXiv:2609.25657v2  [cs.LG]  1 Dec 2026",
       "verdict": "CORROBORATED",
       "record_path": "papers/10.48550_arXiv.2609.25657/record.json",
-      "readme_path": "papers/10.48550_arXiv.2609.25657/README.md"
+      "readme_path": "papers/10.48550_arXiv.2609.25657/README.md",
+      "zenodo_peer_review_doi": "10.5281/zenodo.25777668",
+      "zenodo_peer_review_url": "https://zenodo.org/record/25777668"
     },
     {
       "folder": "10.48550_arXiv.2606.31651",
@@ -40,7 +44,9 @@
       "pdf_version_stamp": "arXiv:2606.31651v2  [cs.AI]  13 Jul 2026",
       "verdict": "CORROBORATED_TRANSCRIPTION",
       "record_path": "papers/10.48550_arXiv.2606.31651/record.json",
-      "readme_path": "papers/10.48550_arXiv.2606.31651/README.md"
+      "readme_path": "papers/10.48550_arXiv.2606.31651/README.md",
+      "zenodo_peer_review_doi": "10.5281/zenodo.25777683",
+      "zenodo_peer_review_url": "https://zenodo.org/record/25777683"
     },
     {
       "folder": "10.48550_arXiv.2509.26603",
@@ -51,7 +57,9 @@
       "pdf_version_stamp": "ICLR 2026 publishedVersion (57pp) & arXiv:2509.26603v1 [cs.CL] 30 Sep 2025 (19pp)",
       "verdict": "ARTIFACT_DISCREPANCY_AUTHOR_CONFIRMED",
       "record_path": "papers/10.48550_arXiv.2509.26603/record.json",
-      "readme_path": "papers/10.48550_arXiv.2509.26603/README.md"
+      "readme_path": "papers/10.48550_arXiv.2509.26603/README.md",
+      "zenodo_peer_review_doi": "10.5281/zenodo.25777692",
+      "zenodo_peer_review_url": "https://zenodo.org/record/25777692"
     },
     {
       "folder": "10.48550_arXiv.2503.10619",
@@ -62,7 +70,9 @@
       "pdf_version_stamp": "arXiv:2503.10619v5  [cs.AI]  28 May 2025",
       "verdict": "ARTIFACT_DISCREPANCY",
       "record_path": "papers/10.48550_arXiv.2503.10619/record.json",
-      "readme_path": "papers/10.48550_arXiv.2503.10619/README.md"
+      "readme_path": "papers/10.48550_arXiv.2503.10619/README.md",
+      "zenodo_peer_review_doi": "10.5281/zenodo.25777708",
+      "zenodo_peer_review_url": "https://zenodo.org/record/25777708"
     }
   ]
 }

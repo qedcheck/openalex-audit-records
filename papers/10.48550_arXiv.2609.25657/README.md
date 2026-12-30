@@ -2,6 +2,7 @@
 
 - **Target DOI**: `https://doi.org/10.48550/arXiv.2609.25657`
 - **OpenAlex Work**: https://openalex.org/W7214245995
+- **Zenodo Peer Review DOI**: [`10.5281/zenodo.25777668`](https://doi.org/10.5281/zenodo.25777668)
 - **Inspected Latest PDF Stamp**: `arXiv:2609.25657v2  [cs.LG]  1 Dec 2026`
 - **Verdict**: `CORROBORATED` (Positive Control: Corroborated (Clean AST & Table Parity))
 - **Audit Date**: `2026-12-30` · **Reviewer**: Yifeng Qin (`signalpass.ai@gmail.com`)

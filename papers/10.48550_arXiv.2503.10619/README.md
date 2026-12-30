@@ -2,6 +2,7 @@
 
 - **Target DOI**: `https://doi.org/10.48550/arXiv.2503.10619`
 - **OpenAlex Work**: https://openalex.org/W4416045849
+- **Zenodo Peer Review DOI**: [`10.5281/zenodo.25777708`](https://doi.org/10.5281/zenodo.25777708)
 - **Inspected Latest PDF Stamp**: `arXiv:2503.10619v5  [cs.AI]  28 May 2025`
 - **Verdict**: `ARTIFACT_DISCREPANCY` (Artifact Discrepancy: Fail-Open Default, 91/100 Slice & 99/100 vs. 100.0% ASR (v5 Verified))
 - **Audit Date**: `2026-12-30` · **Reviewer**: Yifeng Qin (`signalpass.ai@gmail.com`)
